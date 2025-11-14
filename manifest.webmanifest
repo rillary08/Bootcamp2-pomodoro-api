@@ -1,0 +1,21 @@
+{
+    "name": "Pomodoro-API",
+    "short-name": "Pomodoro-API",
+    "start-url": "/",
+    "display": "standalone",
+    "backgroud-color": "#ffffff",
+    "theme-color": "#ffcb05",
+    "icons": [
+        {
+            "src": "/icons/icon48.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/icons/icon128.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+        
+}
